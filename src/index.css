@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+	/* Menimpa font sans default dengan Inter */
+	--font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+	@keyframes slide-in {
+		from {
+			opacity: 0;
+			transform: translateY(20px);
+		}
+		to {
+			opacity: 1;
+			transform: translateY(0);
+		}
+	}
+	--animate-slide-in: slide-in 0.5s ease-out;
+}
+
+@layer base {
+	body {
+		@apply text-white antialiased font-sans;
+	}
+}
+/* Di globals.css */
+ul::-webkit-scrollbar {
+	width: 5px;
+}
+ul::-webkit-scrollbar-thumb {
+	background: var(--color-gray-600);
+	border-radius: 10px;
+}
