@@ -14,7 +14,7 @@ function App() {
 		// return jika klik yang sudah dijawab
 		if (
 			prevSelected[currentQuestion] &&
-			prevSelected[prevSelected.length - 1] === index
+			prevSelected[currentQuestion] === index
 		) {
 			return;
 		}
